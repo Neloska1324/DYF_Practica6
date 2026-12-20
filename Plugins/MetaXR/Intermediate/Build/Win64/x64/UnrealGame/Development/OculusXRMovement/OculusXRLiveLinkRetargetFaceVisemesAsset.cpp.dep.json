@@ -1,0 +1,30 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\source\\oculusxrmovement\\private\\oculusxrlivelinkretargetfacevisemesasset.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\practicas_dispositivosyformatos\\intermediate\\build\\win64\\x64\\practica6\\development\\engine\\sharedpch.engine.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\intermediate\\build\\win64\\x64\\unrealgame\\development\\oculusxrmovement\\definitions.oculusxrmovement.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\source\\oculusxrmovement\\public\\oculusxrlivelinkretargetfacevisemesasset.h",
+            "c:\\program files\\epic games\\ue_5.8\\engine\\source\\runtime\\livelinkanimationcore\\public\\livelinkretargetasset.h",
+            "c:\\program files\\epic games\\ue_5.8\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\livelinkanimationcore\\uht\\livelinkretargetasset.generated.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\source\\oculusxrmovement\\public\\oculusxrmovementtypes.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\intermediate\\build\\win64\\unrealgame\\inc\\oculusxrmovement\\uht\\oculusxrmovementtypes.generated.h",
+            "c:\\program files\\epic games\\ue_5.8\\engine\\source\\runtime\\core\\public\\misc\\engineversioncomparison.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\source\\oculusxrmovement\\public\\oculusxranimcurvemapping.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\intermediate\\build\\win64\\unrealgame\\inc\\oculusxrmovement\\uht\\oculusxranimcurvemapping.generated.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\intermediate\\build\\win64\\unrealgame\\inc\\oculusxrmovement\\uht\\oculusxrlivelinkretargetfacevisemesasset.generated.h",
+            "c:\\program files\\epic games\\ue_5.8\\engine\\source\\runtime\\livelinkinterface\\public\\livelinktypes.h",
+            "c:\\program files\\epic games\\ue_5.8\\engine\\source\\runtime\\livelinkinterface\\public\\livelinkrefskeleton.h",
+            "c:\\program files\\epic games\\ue_5.8\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\livelinkinterface\\uht\\livelinkrefskeleton.generated.h",
+            "c:\\program files\\epic games\\ue_5.8\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\livelinkinterface\\uht\\livelinktypes.generated.h",
+            "c:\\program files\\epic games\\ue_5.8\\engine\\source\\runtime\\core\\public\\algo\\foreach.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\source\\oculusxrmovement\\public\\oculusxrmovement.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\source\\oculusxrmovement\\public\\oculusxrmovementfunctions.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\source\\oculusxrmovement\\private\\oculusxrmovementlog.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

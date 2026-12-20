@@ -1,0 +1,14 @@
+"D:/Practicas_Dispositivosyformatos/Plugins/MetaXR/Source/OculusXRAnchors/Private/OculusXRSpatialAnchorComponent.cpp"
+@"D:/Practicas_Dispositivosyformatos/Plugins/MetaXR/Intermediate/Build/Win64/x64/UnrealGame/Development/OculusXRAnchors/OculusXRAnchors.Shared.rsp"
+/FI"D:/Practicas_Dispositivosyformatos/Intermediate/Build/Win64/x64/Practica6/Development/Engine/SharedPCH.Engine.Project.ValApi.ValExpApi.Cpp20.h"
+/FI"D:/Practicas_Dispositivosyformatos/Plugins/MetaXR/Intermediate/Build/Win64/x64/UnrealGame/Development/OculusXRAnchors/Definitions.OculusXRAnchors.h"
+/Yu"D:/Practicas_Dispositivosyformatos/Intermediate/Build/Win64/x64/Practica6/Development/Engine/SharedPCH.Engine.Project.ValApi.ValExpApi.Cpp20.h"
+/Fp"D:/Practicas_Dispositivosyformatos/Intermediate/Build/Win64/x64/Practica6/Development/Engine/SharedPCH.Engine.Project.ValApi.ValExpApi.Cpp20.h.pch"
+/Fo"D:/Practicas_Dispositivosyformatos/Plugins/MetaXR/Intermediate/Build/Win64/x64/UnrealGame/Development/OculusXRAnchors/OculusXRSpatialAnchorComponent.cpp.obj"
+/experimental:log "D:/Practicas_Dispositivosyformatos/Plugins/MetaXR/Intermediate/Build/Win64/x64/UnrealGame/Development/OculusXRAnchors/OculusXRSpatialAnchorComponent.cpp.sarif"
+/sourceDependencies "D:/Practicas_Dispositivosyformatos/Plugins/MetaXR/Intermediate/Build/Win64/x64/UnrealGame/Development/OculusXRAnchors/OculusXRSpatialAnchorComponent.cpp.dep.json"
+/nologo
+/TP
+/GR-
+/std:c++20
+/wd5054

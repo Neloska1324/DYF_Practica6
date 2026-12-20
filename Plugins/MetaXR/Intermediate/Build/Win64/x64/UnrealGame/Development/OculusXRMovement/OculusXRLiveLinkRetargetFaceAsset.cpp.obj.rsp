@@ -1,0 +1,14 @@
+"D:/Practicas_Dispositivosyformatos/Plugins/MetaXR/Source/OculusXRMovement/Private/OculusXRLiveLinkRetargetFaceAsset.cpp"
+@"D:/Practicas_Dispositivosyformatos/Plugins/MetaXR/Intermediate/Build/Win64/x64/UnrealGame/Development/OculusXRMovement/OculusXRMovement.Shared.rsp"
+/FI"D:/Practicas_Dispositivosyformatos/Intermediate/Build/Win64/x64/Practica6/Development/Engine/SharedPCH.Engine.Project.ValApi.ValExpApi.Cpp20.h"
+/FI"D:/Practicas_Dispositivosyformatos/Plugins/MetaXR/Intermediate/Build/Win64/x64/UnrealGame/Development/OculusXRMovement/Definitions.OculusXRMovement.h"
+/Yu"D:/Practicas_Dispositivosyformatos/Intermediate/Build/Win64/x64/Practica6/Development/Engine/SharedPCH.Engine.Project.ValApi.ValExpApi.Cpp20.h"
+/Fp"D:/Practicas_Dispositivosyformatos/Intermediate/Build/Win64/x64/Practica6/Development/Engine/SharedPCH.Engine.Project.ValApi.ValExpApi.Cpp20.h.pch"
+/Fo"D:/Practicas_Dispositivosyformatos/Plugins/MetaXR/Intermediate/Build/Win64/x64/UnrealGame/Development/OculusXRMovement/OculusXRLiveLinkRetargetFaceAsset.cpp.obj"
+/experimental:log "D:/Practicas_Dispositivosyformatos/Plugins/MetaXR/Intermediate/Build/Win64/x64/UnrealGame/Development/OculusXRMovement/OculusXRLiveLinkRetargetFaceAsset.cpp.sarif"
+/sourceDependencies "D:/Practicas_Dispositivosyformatos/Plugins/MetaXR/Intermediate/Build/Win64/x64/UnrealGame/Development/OculusXRMovement/OculusXRLiveLinkRetargetFaceAsset.cpp.dep.json"
+/nologo
+/TP
+/GR-
+/std:c++20
+/wd5054

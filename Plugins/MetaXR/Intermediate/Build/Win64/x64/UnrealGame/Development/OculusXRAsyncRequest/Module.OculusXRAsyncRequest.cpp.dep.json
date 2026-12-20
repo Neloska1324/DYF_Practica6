@@ -1,0 +1,24 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\intermediate\\build\\win64\\x64\\unrealgame\\development\\oculusxrasyncrequest\\module.oculusxrasyncrequest.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\practicas_dispositivosyformatos\\intermediate\\build\\win64\\x64\\practica6\\development\\engine\\sharedpch.engine.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\intermediate\\build\\win64\\x64\\unrealgame\\development\\oculusxrasyncrequest\\definitions.oculusxrasyncrequest.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\intermediate\\build\\win64\\unrealgame\\inc\\oculusxrasyncrequest\\uht\\oculusxrasyncrequest.init.gen.cpp",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\intermediate\\build\\win64\\unrealgame\\inc\\oculusxrasyncrequest\\uht\\oculusxrasyncrequestsubsystem.gen.cpp",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\source\\oculusxrasyncrequest\\private\\oculusxrasyncrequestsubsystem.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\intermediate\\build\\win64\\unrealgame\\inc\\oculusxrasyncrequest\\uht\\oculusxrasyncrequestsubsystem.generated.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\source\\oculusxrasyncrequest\\private\\oculusxrasyncrequestmodule.cpp",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\source\\oculusxrasyncrequest\\private\\oculusxrasyncrequestmodule.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\source\\oculusxrasyncrequest\\public\\ioculusxrasyncrequestmodule.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\source\\oculusxrasyncrequest\\private\\oculusxrasyncrequestsubsystem.cpp",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\source\\oculusxrasyncrequest\\public\\oculusxrasyncrequestsystem.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\source\\oculusxrasyncrequest\\public\\oculusxrasyncrequestbase.h",
+            "d:\\practicas_dispositivosyformatos\\plugins\\metaxr\\source\\oculusxrasyncrequest\\private\\oculusxrasyncrequestsystem.cpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
